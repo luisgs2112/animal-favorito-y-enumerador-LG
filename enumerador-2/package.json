@@ -1,0 +1,15 @@
+{
+  "name": "enumerador-v2",
+  "version": "1.0.0",
+  "description": "Ejercicio enums TypeScript - géneros, países y lista de películas de ejemplo",
+  "main": "dist/enums.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/enums.js",
+    "dev": "ts-node src/enums.ts",
+    "watch": "tsc --watch"
+  },
+  "author": "Luis",
+  "license": "MIT",
+  "devDependencies": {}
+}
